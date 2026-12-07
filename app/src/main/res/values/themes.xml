@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Bassma" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">#E9B949</item>
+        <item name="colorAccent">#E9B949</item>
+    </style>
+</resources>
